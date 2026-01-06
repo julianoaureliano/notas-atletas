@@ -2,7 +2,7 @@ function calcularMedia(atletas) {
   for (let i = 0; i < atletas.length; i++) {
     let atleta = atletas[i];
 
-    // faz uma cópia das notas
+    // faz uma cópia das nota
     let notasOrdenadas = atleta.notas.slice();
 
     //ordena a matriz
